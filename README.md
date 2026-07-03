@@ -137,7 +137,7 @@ Contributions are welcome!
 
 **Bhagyashree Naigaonkar**
 
-GitHub: https://github.com/your-username
+GitHub: https://github.com/naigaonkarbhagyashree
 
 ---
 
